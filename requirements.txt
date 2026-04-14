@@ -1,0 +1,22 @@
+# Core
+ccxt==4.3.89
+pandas==2.2.2
+numpy==1.26.4
+scipy>=1.12.0
+
+# Visualisation
+matplotlib==3.9.0
+seaborn==0.13.2
+
+# Dashboard
+streamlit==1.35.0
+
+# AI
+openai==1.30.1
+
+# Data
+requests>=2.31.0
+python-dotenv==1.0.1
+
+# Optional (vector memory — only if your OpenAI plan supports embeddings)
+# faiss-cpu==1.8.0
